@@ -1,0 +1,1 @@
+Is a way to measure the understanding of a topic or concept, in the context of Math Academy it will see your mastery in some topics

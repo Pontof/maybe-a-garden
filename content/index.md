@@ -1,6 +1,6 @@
 ---
-title: Welcome to Quartz
+title: maybe a garden
 ---
-
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+A digital garden documenting what I'm building and learning.
+## Projects and Courses
+- [[Math Academy impressions]]
