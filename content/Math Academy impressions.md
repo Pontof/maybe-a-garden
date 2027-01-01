@@ -12,3 +12,4 @@ To be more precise, I was studying Mathematical Foundations I, which seems to be
 
 
 ## 2026-12-30
+
